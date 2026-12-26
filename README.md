@@ -1,5 +1,7 @@
 # Chain.Love MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-chain-love-chain-love-mcp-d0936926/badge.svg)](https://www.tensorblock.co/mcp/servers/github-chain-love-chain-love-mcp-d0936926)
+
 Hosted MCP gateway for AI agents to discover and compare Web3 infrastructure services across 50+ blockchain networks through a single remote endpoint.
 
 ## Overview
